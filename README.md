@@ -11,3 +11,6 @@
 
 ## GIT repo-ны зорилго
 энэ репо нь GIT-ийн үндсийг сурахад зориулагдсан.
+
+ ##  миний репоны холбоос
+ https://github.com/tenuuka37-commits/my-second-git
